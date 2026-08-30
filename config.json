@@ -1,0 +1,39 @@
+{
+    "bot_token": "8742577428:AAHP5dGu5Vm9dE3ElDNHkk0mcucZ58eQvOk",
+    "admin_ids": [8509857910],
+    "admin_username": "@rohitxofficial",
+    "chat_id": null,
+    "bot_name": "NEUTRON SMS BOMBER",
+    "bot_version": "2.0",
+    "premium_plans": {
+        "plan1": {
+            "name": "💸 19 - 1 Day",
+            "price": "₹19",
+            "duration_hours": 24,
+            "bomb_time": 4,
+            "validity_text": "1 Day"
+        },
+        "plan2": {
+            "name": "💸 59 - 6 Days",
+            "price": "₹59",
+            "duration_hours": 144,
+            "bomb_time": 4,
+            "validity_text": "6 Days"
+        },
+        "plan3": {
+            "name": "💸 99 - 15 Days",
+            "price": "₹99",
+            "duration_hours": 360,
+            "bomb_time": 4,
+            "validity_text": "15 Days"
+        },
+        "plan4": {
+            "name": "💸 149 - 30 Days",
+            "price": "₹149",
+            "duration_hours": 720,
+            "bomb_time": 4,
+            "validity_text": "30 Days"
+        }
+    },
+    "banner_ascii": "\n╔════════════════════════════════════════╗\n║     💣 NEUTRON SMS BOMBER v2.0        ║\n╠════════════════════════════════════════╝\n║  Owner: @rohitxofficial                ║\n║  Status: ACTIVE 🔥                     ║\n╚════════════════════════════════════════╝\n"
+}

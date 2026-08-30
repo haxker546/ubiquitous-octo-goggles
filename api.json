@@ -1,0 +1,38 @@
+{
+    "sms_apis": [
+        {
+            "name": "Bomb API 1",
+            "url": "https://rohitapi2026.vercel.app/bomb/{number}/{count}",
+            "method": "GET",
+            "active": true
+        },
+        {
+            "name": "Bomb API 2",
+            "url": "https://smsapi2.vercel.app/bomb/{number}/{count}",
+            "method": "GET",
+            "active": true
+        },
+        {
+            "name": "Bomb API 3",
+            "url": "https://highsms3-hazel.vercel.app/bomb/{number}/{count}",
+            "method": "GET",
+            "active": true
+        },
+        {
+            "name": "Bomb API 4",
+            "url": "https://rohitapi4.vercel.app/bomb/{number}/{count}",
+            "method": "GET",
+            "active": true
+        }
+    ],
+    "extra_apis": {
+        "weather": "https://api.openweathermap.org/data/2.5/weather",
+        "ip_info": "https://ipapi.co/json/",
+        "ping": "https://api-ping.vercel.app/ping"
+    },
+    "api_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+        "Accept": "application/json"
+    },
+    "api_timeout": 10
+}
